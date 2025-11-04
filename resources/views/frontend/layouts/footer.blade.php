@@ -9,7 +9,7 @@
 
                 <div class="social-icons mb-sm-30">
                     <a href="https://www.instagram.com/kbkmlangagedha_/"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.youtube.com/@KBKMLangagedha"><i class="fa-brands fa-youtube"></i></a>
                     <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
                 </div>
             </div>
