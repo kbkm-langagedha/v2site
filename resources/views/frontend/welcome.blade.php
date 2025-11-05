@@ -50,7 +50,7 @@
                                 <span class="fs-40 bg-blur px-3 py-2 rounded-1 d-inline-block mb-2"
                                     style="color: #f0e3c0;">Gerbang
                                     Menuju</span> <br>
-                                Budaya Langagedha
+                                Budaya Langagedha Nusa Tenggara Timur
                             </h1>
                             <p class="col-lg-10 wow fadeInUp" data-wow-delay=".6s">
                                 Jelajahi keindahan warisan budaya Langagedha dari Nusa Tenggara Timur. Tempat
